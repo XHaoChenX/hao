@@ -6,8 +6,15 @@
     <description>Recent content on Hao的主页</description>
     <generator>Hugo -- 0.161.1</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 31 May 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 02:30:00 +0800</lastBuildDate>
     <atom:link href="https://xhaochenx.github.io/hao/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>简历AI分析助手（纯插件版）</title>
+      <link>https://xhaochenx.github.io/hao/posts/lie2/</link>
+      <pubDate>Mon, 23 Nov 2026 02:30:00 +0800</pubDate>
+      <guid>https://xhaochenx.github.io/hao/posts/lie2/</guid>
+      <description>纯 Chrome 插件版的简历分析助手，自备 DeepSeek API Key，打开简历即可看到匹配度和理由</description>
+    </item>
     <item>
       <title>简历AI分析助手</title>
       <link>https://xhaochenx.github.io/hao/posts/lie/</link>
