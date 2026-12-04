@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto" data-theme="light">
+<html lang="zh" dir="auto" data-theme="light">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -18,7 +18,8 @@
 <link rel="mask-icon" href="https://xhaochenx.github.io/hao/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="https://xhaochenx.github.io/hao/posts/ios-ai-notes-implementation/">
+<link rel="alternate" hreflang="zh" href="https://xhaochenx.github.io/hao/posts/ios-ai-notes-implementation/">
+<link rel="alternate" hreflang="en" href="https://xhaochenx.github.io/hao/en/posts/ios-ai-notes-implementation/">
 <noscript>
     <style>
         #theme-toggle,
@@ -79,7 +80,7 @@
   ],
   "articleBody": "个人小项目 iOS App: AI笔记 尝试用非向量数据库方式来做 RAG。\n向量数据库不管是向量化还是检索都依赖一个向量模型，对于检索量不大、不涉及大并发的情况，其实这种方式很浪费资源。而且向量数据库召回甚至有时候不如直接 grep（Claude Code 就是如此做的）。\n当然我尝试用 SQLite 去实现，其实与 LLM Wiki 也有异曲同工之处——我定义归档规则、检索方式，这些你可以理解为数据库的 Skills？\n不管检索方式如何，其实本质也不过是获取对应数据拼接给模型而已。\niOS App: AI笔记 架构图链接\n技术栈 Swift + SQLite 参考 OpenClaw 记忆系统 功能 笔记记录 · AI 自动记忆 · 智能提醒 · 精准问答 特点 舍弃向量数据库，SQLite 做长记忆，短期用纯文本 ",
   "wordCount" : "41",
-  "inLanguage": "en",
+  "inLanguage": "zh",
   "datePublished": "2026-03-11T00:00:00Z",
   "dateModified": "2026-03-11T00:00:00Z",
   "author":{
@@ -127,9 +128,26 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
+                    <ul class="lang-switch"><li>|</li>
+                        <li>
+                            <a href="https://xhaochenx.github.io/hao/en/" title="English"
+                                aria-label="English">En</a>
+                        </li>
+                    </ul>
             </div>
         </div>
         <ul id="menu">
+            <li>
+                <a href="https://xhaochenx.github.io/lie2page/" title="个人小作品">
+                    <span>个人小作品</span>&nbsp;
+                    <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="12" width="12">
+                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14L21 3"></path>
+                    </svg>
+                </a>
+            </li>
             <li>
                 <a href="https://xhaochenx.github.io/hao/about/" title="关于Hao">
                     <span>关于Hao</span>
@@ -146,7 +164,12 @@
     <h1 class="post-title entry-hint-parent">
       个人iOS AI笔记软件实现
     </h1>
-    <div class="post-meta"><span title='2026-03-11 00:00:00 +0000 UTC'>March 11, 2026</span>&nbsp;·&nbsp;<span>HaoChen</span>
+    <div class="post-meta"><span title='2026-03-11 00:00:00 +0000 UTC'>2026年3月11日</span>&nbsp;·&nbsp;<span>HaoChen</span>&nbsp;|&nbsp;<span>语言:</span>
+<ul class="i18n_list">
+    <li>
+        <a href="https://xhaochenx.github.io/hao/en/posts/ios-ai-notes-implementation/">En</a>
+    </li>
+</ul>
 
 </div>
   </header> 

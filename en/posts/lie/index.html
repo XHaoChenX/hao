@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="light">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>AI CV Analysis Assistant | Hao&#39;s Home</title>
+<meta name="keywords" content="">
+<meta name="description" content="An AI assistant for analyzing CVs in an executive-search workflow (Go &#43; a Chrome extension)">
+<meta name="author" content="HaoChen">
+<link rel="canonical" href="https://xhaochenx.github.io/hao/en/posts/lie/">
+<link crossorigin="anonymous" href="https://xhaochenx.github.io/hao/assets/css/stylesheet.199042e659bc7245f5609d333d6c044eb554a0640849bb874e1dff8eb0f57209.css" integrity="sha256-GZBC5lm8ckX1YJ0zPWwETrVUoGQISbuHTh3/jrD1cgk=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://xhaochenx.github.io/hao/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://xhaochenx.github.io/hao/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://xhaochenx.github.io/hao/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://xhaochenx.github.io/hao/apple-touch-icon.png">
+<link rel="mask-icon" href="https://xhaochenx.github.io/hao/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="zh" href="https://xhaochenx.github.io/hao/posts/lie/">
+<link rel="alternate" hreflang="en" href="https://xhaochenx.github.io/hao/en/posts/lie/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    }
+
+</script><meta property="og:url" content="https://xhaochenx.github.io/hao/en/posts/lie/">
+  <meta property="og:site_name" content="Hao&#39;s Home">
+  <meta property="og:title" content="AI CV Analysis Assistant">
+  <meta property="og:description" content="An AI assistant for analyzing CVs in an executive-search workflow (Go &#43; a Chrome extension)">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-05-31T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-05-31T00:00:00+00:00">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI CV Analysis Assistant">
+<meta name="twitter:description" content="An AI assistant for analyzing CVs in an executive-search workflow (Go &#43; a Chrome extension)">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "https://xhaochenx.github.io/hao/en/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "AI CV Analysis Assistant",
+      "item": "https://xhaochenx.github.io/hao/en/posts/lie/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "AI CV Analysis Assistant",
+  "name": "AI CV Analysis Assistant",
+  "description": "An AI assistant for analyzing CVs in an executive-search workflow (Go + a Chrome extension)",
+  "keywords": [
+    
+  ],
+  "articleBody": " Stack Go backend + Chrome frontend Role An AI tool for matching and analyzing CVs Architecture Decoupled frontend and backend Deployment Install the extension; analysis is a context-menu action Why A friend in executive search asked me whether a candidate was a fit. Their workflow is fixed: open the CV, decide whether it matches the requirements, then start the conversation. That analysis is a very good place to use AI to speed the work up, so I put an assistant together on the side.\nApproach The assistant uses a split frontend and backend. A Chrome extension is fine for simple text analysis, but inside an extension is a poor place for complex agent logic or large-text analysis. Go implements that complex logic. The extension only does what it is good at: call the backend and show the result.\nHow it is used The agent app is the backend, with a small settings view for the job description (JD). After that, the context-menu action sends the CV to the backend and shows the result. The loop is: open the CV, choose Analyze, repeat.\nResult ",
+  "wordCount" : "183",
+  "inLanguage": "en",
+  "datePublished": "2026-05-31T00:00:00Z",
+  "dateModified": "2026-05-31T00:00:00Z",
+  "author":{
+    "@type": "Person",
+    "name": "HaoChen"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://xhaochenx.github.io/hao/en/posts/lie/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Hao's Home",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://xhaochenx.github.io/hao/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="https://xhaochenx.github.io/hao/en/" accesskey="h" title="Hao&#39;s Home (Alt + H)">Hao&#39;s Home</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                    <ul class="lang-switch"><li>|</li>
+                        <li>
+                            <a href="https://xhaochenx.github.io/hao/" title="中文"
+                                aria-label="中文">Zh</a>
+                        </li>
+                    </ul>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="https://xhaochenx.github.io/lie2page/" title="Personal works">
+                    <span>Personal works</span>&nbsp;
+                    <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="12" width="12">
+                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14L21 3"></path>
+                    </svg>
+                </a>
+            </li>
+            <li>
+                <a href="https://xhaochenx.github.io/hao/en/about/" title="About Hao">
+                    <span>About Hao</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      AI CV Analysis Assistant
+    </h1>
+    <div class="post-meta"><span title='2026-05-31 00:00:00 +0000 UTC'>May 31, 2026</span>&nbsp;·&nbsp;<span>HaoChen</span>&nbsp;|&nbsp;<span>Translations:</span>
+<ul class="i18n_list">
+    <li>
+        <a href="https://xhaochenx.github.io/hao/posts/lie/">Zh</a>
+    </li>
+</ul>
+
+</div>
+  </header> 
+  <div class="post-content"><table>
+  <thead>
+      <tr>
+          <th>Stack</th>
+          <th>Go backend + Chrome frontend</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Role</td>
+          <td>An AI tool for matching and analyzing CVs</td>
+      </tr>
+      <tr>
+          <td>Architecture</td>
+          <td>Decoupled frontend and backend</td>
+      </tr>
+      <tr>
+          <td>Deployment</td>
+          <td>Install the extension; analysis is a context-menu action</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="why">Why<a hidden class="anchor" aria-hidden="true" href="#why">#</a></h2>
+<p>A friend in executive search asked me whether a candidate was a fit. Their workflow is fixed: open the CV, decide whether it matches the requirements, then start the conversation. That analysis is a very good place to use AI to speed the work up, so I put an assistant together on the side.</p>
+<h2 id="approach">Approach<a hidden class="anchor" aria-hidden="true" href="#approach">#</a></h2>
+<p>The assistant uses a split frontend and backend. A Chrome extension is fine for simple text analysis, but inside an extension is a poor place for complex agent logic or large-text analysis. Go implements that complex logic. The extension only does what it is good at: call the backend and show the result.</p>
+<h2 id="how-it-is-used">How it is used<a hidden class="anchor" aria-hidden="true" href="#how-it-is-used">#</a></h2>
+<p>The agent app is the backend, with a small settings view for the job description (JD). After that, the context-menu action sends the CV to the backend and shows the result. The loop is: open the CV, choose Analyze, repeat.</p>
+<h2 id="result">Result<a hidden class="anchor" aria-hidden="true" href="#result">#</a></h2>
+<video controls width="100%">
+  <source src="https://xhaochenx.github.io/hao/lie.mp4" type="video/mp4">
+</video>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="https://xhaochenx.github.io/hao/en/">Hao&#39;s Home</a></span> · 
+
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>

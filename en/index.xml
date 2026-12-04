@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Hao&#39;s Home</title>
+    <link>https://xhaochenx.github.io/hao/en/</link>
+    <description>Recent content on Hao&#39;s Home</description>
+    <generator>Hugo -- 0.161.1</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 23 Nov 2026 02:30:00 +0800</lastBuildDate>
+    <atom:link href="https://xhaochenx.github.io/hao/en/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI CV Analysis Assistant (Extension Only)</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/lie2/</link>
+      <pubDate>Mon, 23 Nov 2026 02:30:00 +0800</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/lie2/</guid>
+      <description>A Chrome-extension-only CV analysis assistant. Bring your own DeepSeek API key; open a CV and see the match score and the reasons.</description>
+    </item>
+    <item>
+      <title>AI CV Analysis Assistant</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/lie/</link>
+      <pubDate>Sun, 31 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/lie/</guid>
+      <description>An AI assistant for analyzing CVs in an executive-search workflow (Go + a Chrome extension)</description>
+    </item>
+    <item>
+      <title>Repository Analysis with an Agent Swarm</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/agents-cpp/</link>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/agents-cpp/</guid>
+      <description>Practice and reflections on having multiple agents analyze a repository concurrently and draw its architecture diagram (C++)</description>
+    </item>
+    <item>
+      <title>Drawing a Heart with Vulkan</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/heart-demo/</link>
+      <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/heart-demo/</guid>
+      <description>A Vulkan demo that renders a heart, for reviewing GPU scheduling</description>
+    </item>
+    <item>
+      <title>Implementing Dabai Agent</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/dabai-agent/</link>
+      <pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/dabai-agent/</guid>
+      <description>A general-purpose AI agent engine (C++)</description>
+    </item>
+    <item>
+      <title>Notes on ROS 2</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/ros2demo/</link>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/ros2demo/</guid>
+      <description>How ROS 1 and ROS 2 differ: the RMW abstraction and DDS implementations</description>
+    </item>
+    <item>
+      <title>simpleGateway</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/simple-gateway/</link>
+      <pubDate>Thu, 19 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/simple-gateway/</guid>
+      <description>A personal gateway between instant messaging and an on-machine agent</description>
+    </item>
+    <item>
+      <title>An iOS AI Notes App</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/ios-ai-notes-implementation/</link>
+      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/ios-ai-notes-implementation/</guid>
+      <description>Notes on building an iOS AI notes app</description>
+    </item>
+    <item>
+      <title>Personal Workflow</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/personal-workflow-optimization/</link>
+      <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/personal-workflow-optimization/</guid>
+      <description>Personal tools for an AI-assisted workflow</description>
+    </item>
+    <item>
+      <title>About Hao</title>
+      <link>https://xhaochenx.github.io/hao/en/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/about/</guid>
+      <description>&lt;h2 id=&#34;profile&#34;&gt;Profile&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Name&lt;/strong&gt;: HaoChen&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;skills&#34;&gt;Skills&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Primary languages&lt;/strong&gt;: C/C++&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Secondary languages&lt;/strong&gt;: Python, Rust, Java&amp;hellip;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Explored&lt;/strong&gt;: graphics rendering, the Linux kernel, AI exploration, game development (Godot)&amp;hellip;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Machines&lt;/strong&gt;: a Mac laptop, one Windows desktop, one Linux desktop. Linux user for 10+ years.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Editors&lt;/strong&gt;: VS Code day to day, Vim for quick edits, Emacs for notes&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI coding tools&lt;/strong&gt;: Claude Code, Codex, and OpenCode&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;experience&#34;&gt;Experience&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Huawei — 4 years&lt;/li&gt;
+&lt;li&gt;HARMAN — 3 years&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;education&#34;&gt;Education&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;King&amp;rsquo;s College London&lt;/strong&gt; | Master&amp;rsquo;s&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;University of Leeds&lt;/strong&gt; | Bachelor&amp;rsquo;s&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

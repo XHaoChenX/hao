@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="light">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>AI CV Analysis Assistant (Extension Only) | Hao&#39;s Home</title>
+<meta name="keywords" content="">
+<meta name="description" content="A Chrome-extension-only CV analysis assistant. Bring your own DeepSeek API key; open a CV and see the match score and the reasons.">
+<meta name="author" content="HaoChen">
+<link rel="canonical" href="https://xhaochenx.github.io/hao/en/posts/lie2/">
+<link crossorigin="anonymous" href="https://xhaochenx.github.io/hao/assets/css/stylesheet.199042e659bc7245f5609d333d6c044eb554a0640849bb874e1dff8eb0f57209.css" integrity="sha256-GZBC5lm8ckX1YJ0zPWwETrVUoGQISbuHTh3/jrD1cgk=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://xhaochenx.github.io/hao/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://xhaochenx.github.io/hao/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://xhaochenx.github.io/hao/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://xhaochenx.github.io/hao/apple-touch-icon.png">
+<link rel="mask-icon" href="https://xhaochenx.github.io/hao/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="zh" href="https://xhaochenx.github.io/hao/posts/lie2/">
+<link rel="alternate" hreflang="en" href="https://xhaochenx.github.io/hao/en/posts/lie2/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    }
+
+</script><meta property="og:url" content="https://xhaochenx.github.io/hao/en/posts/lie2/">
+  <meta property="og:site_name" content="Hao&#39;s Home">
+  <meta property="og:title" content="AI CV Analysis Assistant (Extension Only)">
+  <meta property="og:description" content="A Chrome-extension-only CV analysis assistant. Bring your own DeepSeek API key; open a CV and see the match score and the reasons.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-11-23T02:30:00+08:00">
+    <meta property="article:modified_time" content="2026-11-23T02:30:00+08:00">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI CV Analysis Assistant (Extension Only)">
+<meta name="twitter:description" content="A Chrome-extension-only CV analysis assistant. Bring your own DeepSeek API key; open a CV and see the match score and the reasons.">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "https://xhaochenx.github.io/hao/en/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "AI CV Analysis Assistant (Extension Only)",
+      "item": "https://xhaochenx.github.io/hao/en/posts/lie2/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "AI CV Analysis Assistant (Extension Only)",
+  "name": "AI CV Analysis Assistant (Extension Only)",
+  "description": "A Chrome-extension-only CV analysis assistant. Bring your own DeepSeek API key; open a CV and see the match score and the reasons.",
+  "keywords": [
+    
+  ],
+  "articleBody": " Stack Chrome extension + DeepSeek Role An AI tool for matching and analyzing CVs Architecture Extension only; no separate backend Deployment Unzip it and load it on the Chrome extensions page Why The previous assistant was split into a frontend and a backend: the extension sent the request and showed the result, and a standalone Go backend did the analysis. Quite a few people were interested, but installing it meant running that backend themselves. I spent an afternoon folding it into an extension-only build. A Cursor subscription still had more quota than I was going to use, so I used it for this.\nUsage Download and documentation: the extension page. I built this on the side while learning an open-source extension framework. It is only for learning and personal use.\nUnzip it, open chrome://extensions, turn on Developer mode, and drop the folder in.\nAnalysis uses your own DeepSeek API key, stored only locally. Enter the key and the job description (JD), open a candidate’s CV, and run the analysis. You get a match score, where it fits, and where it does not. The result can be copied as-is.\nResult Enter the key and the JD on the right. The page shows the match score and the reasons directly.\n",
+  "wordCount" : "208",
+  "inLanguage": "en",
+  "datePublished": "2026-11-23T02:30:00+08:00",
+  "dateModified": "2026-11-23T02:30:00+08:00",
+  "author":{
+    "@type": "Person",
+    "name": "HaoChen"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://xhaochenx.github.io/hao/en/posts/lie2/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Hao's Home",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://xhaochenx.github.io/hao/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="https://xhaochenx.github.io/hao/en/" accesskey="h" title="Hao&#39;s Home (Alt + H)">Hao&#39;s Home</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                    <ul class="lang-switch"><li>|</li>
+                        <li>
+                            <a href="https://xhaochenx.github.io/hao/" title="中文"
+                                aria-label="中文">Zh</a>
+                        </li>
+                    </ul>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="https://xhaochenx.github.io/lie2page/" title="Personal works">
+                    <span>Personal works</span>&nbsp;
+                    <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="12" width="12">
+                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14L21 3"></path>
+                    </svg>
+                </a>
+            </li>
+            <li>
+                <a href="https://xhaochenx.github.io/hao/en/about/" title="About Hao">
+                    <span>About Hao</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      AI CV Analysis Assistant (Extension Only)
+    </h1>
+    <div class="post-meta"><span title='2026-11-23 02:30:00 +0800 CST'>November 23, 2026</span>&nbsp;·&nbsp;<span>HaoChen</span>&nbsp;|&nbsp;<span>Translations:</span>
+<ul class="i18n_list">
+    <li>
+        <a href="https://xhaochenx.github.io/hao/posts/lie2/">Zh</a>
+    </li>
+</ul>
+
+</div>
+  </header> 
+  <div class="post-content"><table>
+  <thead>
+      <tr>
+          <th>Stack</th>
+          <th>Chrome extension + DeepSeek</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Role</td>
+          <td>An AI tool for matching and analyzing CVs</td>
+      </tr>
+      <tr>
+          <td>Architecture</td>
+          <td>Extension only; no separate backend</td>
+      </tr>
+      <tr>
+          <td>Deployment</td>
+          <td>Unzip it and load it on the Chrome extensions page</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="why">Why<a hidden class="anchor" aria-hidden="true" href="#why">#</a></h2>
+<p>The <a href="https://xhaochenx.github.io/hao/en/posts/lie/">previous assistant</a> was split into a frontend and a backend: the extension sent the request and showed the result, and a standalone Go backend did the analysis. Quite a few people were interested, but installing it meant running that backend themselves. I spent an afternoon folding it into an extension-only build. A Cursor subscription still had more quota than I was going to use, so I used it for this.</p>
+<h2 id="usage">Usage<a hidden class="anchor" aria-hidden="true" href="#usage">#</a></h2>
+<p>Download and documentation: <a href="https://xhaochenx.github.io/lie2page/">the extension page</a>. I built this on the side while learning an open-source extension framework. It is only for learning and personal use.</p>
+<p>Unzip it, open <code>chrome://extensions</code>, turn on Developer mode, and drop the folder in.</p>
+<p>Analysis uses your own DeepSeek API key, stored only locally. Enter the key and the job description (JD), open a candidate&rsquo;s CV, and run the analysis. You get a match score, where it fits, and where it does not. The result can be copied as-is.</p>
+<h2 id="result">Result<a hidden class="anchor" aria-hidden="true" href="#result">#</a></h2>
+<p>Enter the key and the JD on the right. The page shows the match score and the reasons directly.</p>
+<p><img alt="CV analysis extension" loading="lazy" src="https://xhaochenx.github.io/hao/lie2example.jpeg"></p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="https://xhaochenx.github.io/hao/en/">Hao&#39;s Home</a></span> · 
+
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>

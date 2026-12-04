@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Hao&#39;s Home</title>
+    <link>https://xhaochenx.github.io/hao/en/posts/</link>
+    <description>Recent content in Posts on Hao&#39;s Home</description>
+    <generator>Hugo -- 0.161.1</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 23 Nov 2026 02:30:00 +0800</lastBuildDate>
+    <atom:link href="https://xhaochenx.github.io/hao/en/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI CV Analysis Assistant (Extension Only)</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/lie2/</link>
+      <pubDate>Mon, 23 Nov 2026 02:30:00 +0800</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/lie2/</guid>
+      <description>A Chrome-extension-only CV analysis assistant. Bring your own DeepSeek API key; open a CV and see the match score and the reasons.</description>
+    </item>
+    <item>
+      <title>AI CV Analysis Assistant</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/lie/</link>
+      <pubDate>Sun, 31 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/lie/</guid>
+      <description>An AI assistant for analyzing CVs in an executive-search workflow (Go + a Chrome extension)</description>
+    </item>
+    <item>
+      <title>Repository Analysis with an Agent Swarm</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/agents-cpp/</link>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/agents-cpp/</guid>
+      <description>Practice and reflections on having multiple agents analyze a repository concurrently and draw its architecture diagram (C++)</description>
+    </item>
+    <item>
+      <title>Drawing a Heart with Vulkan</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/heart-demo/</link>
+      <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/heart-demo/</guid>
+      <description>A Vulkan demo that renders a heart, for reviewing GPU scheduling</description>
+    </item>
+    <item>
+      <title>Implementing Dabai Agent</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/dabai-agent/</link>
+      <pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/dabai-agent/</guid>
+      <description>A general-purpose AI agent engine (C++)</description>
+    </item>
+    <item>
+      <title>Notes on ROS 2</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/ros2demo/</link>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/ros2demo/</guid>
+      <description>How ROS 1 and ROS 2 differ: the RMW abstraction and DDS implementations</description>
+    </item>
+    <item>
+      <title>simpleGateway</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/simple-gateway/</link>
+      <pubDate>Thu, 19 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/simple-gateway/</guid>
+      <description>A personal gateway between instant messaging and an on-machine agent</description>
+    </item>
+    <item>
+      <title>An iOS AI Notes App</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/ios-ai-notes-implementation/</link>
+      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/ios-ai-notes-implementation/</guid>
+      <description>Notes on building an iOS AI notes app</description>
+    </item>
+    <item>
+      <title>Personal Workflow</title>
+      <link>https://xhaochenx.github.io/hao/en/posts/personal-workflow-optimization/</link>
+      <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://xhaochenx.github.io/hao/en/posts/personal-workflow-optimization/</guid>
+      <description>Personal tools for an AI-assisted workflow</description>
+    </item>
+  </channel>
+</rss>

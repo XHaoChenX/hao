@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto" data-theme="light">
+<html lang="zh" dir="auto" data-theme="light">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -18,7 +18,8 @@
 <link rel="mask-icon" href="https://xhaochenx.github.io/hao/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="https://xhaochenx.github.io/hao/posts/lie/">
+<link rel="alternate" hreflang="zh" href="https://xhaochenx.github.io/hao/posts/lie/">
+<link rel="alternate" hreflang="en" href="https://xhaochenx.github.io/hao/en/posts/lie/">
 <noscript>
     <style>
         #theme-toggle,
@@ -79,7 +80,7 @@
   ],
   "articleBody": " 技术栈 Go 后端 + Chrome 前端 定位 AI 简历匹配分析工具 架构 前后端分离 部署 只需要在浏览器装个插件, 后续就能右键分析了 起因 因为帮一个猎头朋友看一个候选人简历是否合适，发现她们工作流其实很固定：打开候选人简历 → 判断是否匹配要求 → 进行交流。这个分析过程其实非常适合用 AI 去提效，所以就顺手做了一个分析助手。\n想法 这个助手我采用了前后端分离架构，因为我觉得 Chrome 插件做简单文本分析还行，但是插件内部不适合做复杂agent逻辑或大文本分析。所以我直接让 Go 负责复杂逻辑实现，Chrome 插件只做它最擅长的事情——调用后端服务和展示结果。\n助手操作方式 操作方式也极其简单：Agent App 作为后端，同时有个简单配置界面可以配置 JD。配置好后，浏览器后续只要右键点分析，直接就会对后端发起请求并且展示结果。后续只需要打开候选人简历 → 右键分析 → 不断循环就行。\n效果 效果如下所示：\n",
   "wordCount" : "40",
-  "inLanguage": "en",
+  "inLanguage": "zh",
   "datePublished": "2026-05-31T00:00:00Z",
   "dateModified": "2026-05-31T00:00:00Z",
   "author":{
@@ -127,9 +128,26 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
+                    <ul class="lang-switch"><li>|</li>
+                        <li>
+                            <a href="https://xhaochenx.github.io/hao/en/" title="English"
+                                aria-label="English">En</a>
+                        </li>
+                    </ul>
             </div>
         </div>
         <ul id="menu">
+            <li>
+                <a href="https://xhaochenx.github.io/lie2page/" title="个人小作品">
+                    <span>个人小作品</span>&nbsp;
+                    <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="12" width="12">
+                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14L21 3"></path>
+                    </svg>
+                </a>
+            </li>
             <li>
                 <a href="https://xhaochenx.github.io/hao/about/" title="关于Hao">
                     <span>关于Hao</span>
@@ -146,7 +164,12 @@
     <h1 class="post-title entry-hint-parent">
       简历AI分析助手
     </h1>
-    <div class="post-meta"><span title='2026-05-31 00:00:00 +0000 UTC'>May 31, 2026</span>&nbsp;·&nbsp;<span>HaoChen</span>
+    <div class="post-meta"><span title='2026-05-31 00:00:00 +0000 UTC'>2026年5月31日</span>&nbsp;·&nbsp;<span>HaoChen</span>&nbsp;|&nbsp;<span>语言:</span>
+<ul class="i18n_list">
+    <li>
+        <a href="https://xhaochenx.github.io/hao/en/posts/lie/">En</a>
+    </li>
+</ul>
 
 </div>
   </header> 
